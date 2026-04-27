@@ -1,0 +1,65 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "pinentry",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.3.1-1",
+        "old": "1.3.1-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "pinentry",
+        "old": "pinentry"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.3.1",
+        "old": "1.3.1"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 3,
+      "old_total": 3,
+      "removed": [],
+      "unchanged": [
+        "pinentry-1.1.1-coverity.patch",
+        "pinentry-1.3.1.tar.bz2",
+        "pinentry-wrapper"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "3968eed4c039d735e26b0ea4463853dfd57b3cfab9e2cd635aa2fd33cb1144f0",
+      "exists_in_core": true,
+      "new_sha256": "3968eed4c039d735e26b0ea4463853dfd57b3cfab9e2cd635aa2fd33cb1144f0",
+      "old_lock_sha256": "3968eed4c039d735e26b0ea4463853dfd57b3cfab9e2cd635aa2fd33cb1144f0"
+    },
+    "spec_file": "pinentry.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "pinentry",
+  "run_id": "20260427T175349Z"
+}

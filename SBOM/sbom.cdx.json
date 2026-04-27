@@ -1,0 +1,174 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnupg.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "pinentry",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "pinentry"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.3.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3968eed4c039d735e26b0ea4463853dfd57b3cfab9e2cd635aa2fd33cb1144f0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0c0bd8a9984da96b490afe63a95de3d26bfbe028b8a7003ff41460bee1495c97"
+        }
+      ],
+      "purl": "pkg:rpm/pinentry@1.3.1-1",
+      "type": "library",
+      "version": "1.3.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bc72ee27c7239007ab1896c3c2fae53b076e2c9bd2483dc2769a16902bce8c04"
+        }
+      ],
+      "name": "pinentry-1.3.1.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://gnupg.org/ftp/gcrypt/pinentry/pinentry-1.3.1.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "pinentry-1.3.1.tar.bz2"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "223602a71d915750a266ce6d0eaf75ae9c761c3344022031bb81f26e1420cf4d"
+        }
+      ],
+      "name": "pinentry-1.1.1-coverity.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/pinentry/raw/rawhide/f/pinentry-1.1.1-coverity.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "pinentry-1.1.1-coverity.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "02397e9e7dd2a80c565976a3b1c9755f109f6ac16eef4187018669afc1e7f589"
+        }
+      ],
+      "name": "pinentry-wrapper",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "10"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/pinentry/raw/rawhide/f/pinentry-wrapper"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "pinentry-wrapper"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnupg.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "pinentry",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "pinentry"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.3.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3968eed4c039d735e26b0ea4463853dfd57b3cfab9e2cd635aa2fd33cb1144f0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0c0bd8a9984da96b490afe63a95de3d26bfbe028b8a7003ff41460bee1495c97"
+        }
+      ],
+      "purl": "pkg:rpm/pinentry@1.3.1-1",
+      "type": "library",
+      "version": "1.3.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
